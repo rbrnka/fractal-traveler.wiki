@@ -1,0 +1,1 @@
+By Radim Brnka © 2025
