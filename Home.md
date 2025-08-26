@@ -1,4 +1,4 @@
-# Synaptory Fractal Traveler
+# Synaptory Fractal Traveler Wiki
 ![Release](https://img.shields.io/github/v/release/rbrnka/fractal-traveler)
 ![Status](https://img.shields.io/badge/Status-stable-darkgreen)
 ![https://github.com/rbrnka/fractal-traveler?tab=MIT-1-ov-file](https://img.shields.io/github/license/rbrnka/fractal-traveler)
@@ -9,8 +9,8 @@
 
 ## > [Home](https://github.com/rbrnka/fractal-traveler/wiki)
 ## [Controls](https://github.com/rbrnka/fractal-traveler/wiki/Controls)
-## Getting Started
-## Changelog
+## [Getting Started](https://github.com/rbrnka/fractal-traveler/wiki)
+## [Changelog](https://github.com/rbrnka/fractal-traveler/wiki)
 
 ---
 *By Radim Brnka © 2025, Inspired by the intricate beauty of fractals, developed for interactive exploration and learning.*
