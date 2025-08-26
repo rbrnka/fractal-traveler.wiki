@@ -5,10 +5,12 @@
 ![GitHub Release Date](https://img.shields.io/github/release-date/rbrnka/fractal-traveler)
 
 ![ftraveler-header](https://github.com/user-attachments/assets/12f62198-058e-42e5-af15-739256a72425)
+---
 
-## Features
+## > [Home](https://github.com/rbrnka/fractal-traveler/wiki)
 ## [Controls](https://github.com/rbrnka/fractal-traveler/wiki/Controls)
 ## Getting Started
 ## Changelog
 
+---
 *By Radim Brnka © 2025, Inspired by the intricate beauty of fractals, developed for interactive exploration and learning.*
