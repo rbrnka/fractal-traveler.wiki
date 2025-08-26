@@ -37,6 +37,3 @@
 - `One Finger Tap`: Center & Generate URL link
 - `One Finger Double-tap`: Zoom-in/out & Center
 - `Pinch`: Pan & Zoom & Rotate
-
----
-*By Radim Brnka © 2025, Inspired by the intricate beauty of fractals, developed for interactive exploration and learning.*
