@@ -6,10 +6,10 @@
 
 ![ftraveler-header](https://github.com/user-attachments/assets/12f62198-058e-42e5-af15-739256a72425)
 
-## [Features](https://github.com/rbrnka/fractal-traveler/wiki/Features)
+## [Home](https://github.com/rbrnka/fractal-traveler/wiki)
 ## > Controls
-## Getting Started
-## Changelog
+## [Getting Started](https://github.com/rbrnka/fractal-traveler/wiki)
+## [Changelog](https://github.com/rbrnka/fractal-traveler/wiki)
 
 ## Controls
 ### Buttons
