@@ -7,7 +7,7 @@
 ![ftraveler-header](https://github.com/user-attachments/assets/12f62198-058e-42e5-af15-739256a72425)
 
 ## Features
-## >Controls
+## > Controls
 ## Getting Started
 ## Changelog
 
