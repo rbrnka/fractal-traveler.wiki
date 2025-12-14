@@ -7,5 +7,4 @@
 ![fractal-2025-12-14_16-53-13](https://github.com/user-attachments/assets/eda84d34-78a8-48b5-90f5-b8bed0a5e0df)
 ![fractal-2025-12-14_16-51-15](https://github.com/user-attachments/assets/8fd80057-25be-4e25-a588-f560de07cb46)
 ![fractal-2025-12-14_16-50-05](https://github.com/user-attachments/assets/29426b86-f10c-482d-8cd3-08f1725b913a)
-![fractal-2025-12-14_16-49-58](https://github.com/user-attachments/assets/53e60180-784a-4a4d-b4cb-ae9dd051a48f)
 ![fractal-2025-12-14_15-17-28](https://github.com/user-attachments/assets/200fb092-fd4f-4a7a-b251-45b0ff460b1e)
