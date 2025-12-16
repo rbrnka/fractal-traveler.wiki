@@ -8,7 +8,6 @@ You can choose to start with any of them, really. Your choice shapes the fractal
 # Changelog
 Latest stable: 
 ![GitHub package.json version](https://img.shields.io/github/package-json/v/rbrnka/fractal-traveler)
-![GitHub commit activity](https://img.shields.io/github/commit-activity/t/rbrnka/fractal-traveler)
 
 ### v1.9
 Coming
