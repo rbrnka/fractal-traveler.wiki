@@ -1,6 +1,4 @@
-
 ![fractal-2025-03-07_09-21-28](https://github.com/user-attachments/assets/3a4e3845-470e-4a22-b452-e74e538f197e)
-
 ![fractal-2025-02-07_09-50-25](https://github.com/user-attachments/assets/83b60989-bbc3-4ca6-9059-7dee000bdfa2)
 <img width="895" height="895" alt="fractal-2025-01-30_17-27-43" src="https://github.com/user-attachments/assets/e27a677a-5447-46a6-b06b-58b8b80c91af" />
 ![fractal-2025-12-14_16-55-22](https://github.com/user-attachments/assets/d9994114-670f-4a60-bcfd-ca83833abe47)
@@ -8,7 +6,7 @@
 ![fractal-2025-12-14_16-51-15](https://github.com/user-attachments/assets/8fd80057-25be-4e25-a588-f560de07cb46)
 ![fractal-2025-12-14_16-50-05](https://github.com/user-attachments/assets/29426b86-f10c-482d-8cd3-08f1725b913a)
 ![fractal-2025-12-14_15-17-28](https://github.com/user-attachments/assets/200fb092-fd4f-4a7a-b251-45b0ff460b1e)
-<img width="3440" height="1440" alt="frac" src="https://github.com/user-attachments/assets/6f9dbd33-4fd4-49be-95e7-b9f049d440ca" />
+![fractal-2025-12-14_15-17-29](https://github.com/user-attachments/assets/6f9dbd33-4fd4-49be-95e7-b9f049d440ca)
 ![fractal-2025-12-15_21-12-08](https://github.com/user-attachments/assets/59d48e26-0f5b-4d38-a25c-3a4476e0b338)
 ![fractal-2025-12-15_21-03-04](https://github.com/user-attachments/assets/007e8fa1-5b63-4da0-a1b0-a76f591886ce)
 ![fractal-2025-12-15_20-59-00](https://github.com/user-attachments/assets/73f08b60-85b8-442e-bdaa-00d4529440a4)
