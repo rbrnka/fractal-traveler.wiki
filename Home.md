@@ -6,6 +6,9 @@ Inspired by the intricate beauty of fractals. Designed as an interactive explora
 You can choose to start with any of them, really. Your choice shapes the fractal of your future experience.
 
 # Changelog
+![GitHub package.json version](https://img.shields.io/github/package-json/v/rbrnka/fractal-traveler)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/t/rbrnka/fractal-traveler)
+
 ### v1.9
 Coming
 
