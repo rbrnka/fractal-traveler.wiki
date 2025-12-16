@@ -5,7 +5,7 @@ Inspired by the intricate beauty of fractals. Designed as an interactive explora
 
 You can choose to start with any of them, really. Your choice shapes the fractal of your future experience.
 
-#Changelog
+# Changelog
 ### v1.9
 Coming
 
