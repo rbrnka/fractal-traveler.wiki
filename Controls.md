@@ -12,7 +12,7 @@ Each of these buttons also has a respective hotkey.
 | `Mandelbrot/Julia` | Switches between Mandelbrot and Julia fractals. When pressed with `Ctrl`, the fractal variables are persisted so you can see the equivalent sets. (`Z`) |
 | `Presets` | Pre-programmed interesting zooms for you to explore (`Num 0-9`) |
 | `Dives` | Pre-programmed animated loops for you to explore (*Julia only*) (`Shift+Num 0-9`) |
-| `cx/cy` | Sliders to adjust the C value in Julia set (`Alt+Arrows`) |
+| `cx/cy` | Sliders to adjust the C value (*Julia only*) (`Alt+Arrows`) |
 | `Reset` | Resets current fractal to default view (`Shift+R`) |
 | `Recolor` | Randomizes color palette (Mandelbrot mode) / Switches color palette to the next predefined theme (*Julia only*) (`T`) |
 | `Screenshot` | Takes a screenshot of the canvas without the controls. Includes watermark of the current coordinates. (`Shift+S`)  |
@@ -45,8 +45,8 @@ Each of these buttons also has a respective hotkey.
 | `Z` | Switch fractals with persisting params (Shows respective fractal counterpart). Julia C translates to Mandelbrot P and vice versa. (`Ctrl` + Switch Fractal Mode Button has the same effect) |
 | `Left / Right` | Horizontal pan (`Shift`: Smoother step) |
 | `Up / Down` | Vertical pan (`Shift`: Smoother step) |
-| `Alt + Left / Right` | Julia: Real part (cx) stepping (`Shift`: Smoother step) |
-| `Alt + Up / Down` | Julia: Imaginary part (cy) stepping (`Shift`: Smoother step) |
+| `Alt + Left / Right` | Real part (cx) stepping (*Julia only*) (`Shift`: Smoother step) |
+| `Alt + Up / Down` | Imaginary part (cy) stepping (*Julia only*) (`Shift`: Smoother step) |
 | `Num 1-9` | Load Preset (`Shift`: Start dive in Julia mode) |
 
 ### Touch Controls
