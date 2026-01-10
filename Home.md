@@ -11,8 +11,8 @@ Latest stable:
 
 ### v1.9
 Coming
-
-### v1.8
+***
+### v1.8 (Mar 2025)
 - Fully asynchronous animations
 - Improved controls (new hotkeys)
 - Allows switching between Mandelbrot and Julia sets, matching each other (Y)
@@ -23,14 +23,14 @@ Coming
   - Animation collisions are no longer happening
   - Normalized rotation
   - Keyboard controls now consider zoom depth and affect the properties proportionally
-
+***
 ### v1.7
 - Julia dives added (super smooth, detailed animated c-transitions)
 - Num hotkeys support for presets and dives
 - Arrow hotkeys pan in Mandelbrot mode
 - Bugs fixed:
   - Centering after resize
-
+***
 ### v1.6
 - Improved Julia coloring
 - Improved Julia demo
@@ -46,14 +46,14 @@ Coming
 - Bugs fixed: 
   - Off-center after screen resize
   - Aspect ratio on high DPR devices
-
+***
 ### v1.5
 - Julia set support
 - Presets with transitions
 - Sliders to control the Julia fractal were added and updated to change the set
 - Screenshot adds fractal coords and settings into watermark
 - Responsive header height
-
+***
 ### v1.4
 - Screenshot button added
 - Touch device optimizations for simultaneous pan, zoom, and rotate
@@ -66,6 +66,6 @@ Coming
   - Double initialization of event listeners
   - infoText not updating properly
   - Header closing on click
-
+***
 ### v1.3
 - This version contains the directory and build structure; previous versions were simple PoCs
