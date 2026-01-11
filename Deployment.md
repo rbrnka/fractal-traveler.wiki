@@ -1,7 +1,3 @@
-Visit https://fractal.brnka.com/
-
-or deploy your own:
-
 ### Prerequisites
 - Node.js (v12 or later)
 - npm (or yarn)
