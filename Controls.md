@@ -42,7 +42,7 @@ Each of these buttons also has a respective hotkey.
 | `Shift + S` | Take screenshot |
 | `Space` |  Zoom-in (`Option/Ctrl`: Zoom-out, `Shift`: Smoother step) |
 | `A` | Force resize |
-| `L` | Debug panel *(since 1.9)*|
+| `L` | Toggle debug panel *(since 1.9)*|
 | `Z` | Switch fractals with persisting params (Shows respective fractal counterpart). Julia C translates to Mandelbrot P and vice versa. (`Ctrl` + Switch Fractal Mode Button has the same effect) |
 | `Left / Right` | Horizontal pan (`Shift`: Smoother step) |
 | `Up / Down` | Vertical pan (`Shift`: Smoother step) |
