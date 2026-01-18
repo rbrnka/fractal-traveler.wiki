@@ -13,4 +13,7 @@
 - `npm run dev-nowatch` for local build without watch mode (incl. source maps)
 - `npm run dev-watch` for local build with watch mode (incl. source maps)
 - `npm run test` to run test suites
-- `jsdoc -r ./src/ ./README.md -d ./doc/ ` to build documentation
+- `npm run docs` to generate documentation
+
+### Full docs
+[https://fractal.brnka.com/docs/](Documentation)
