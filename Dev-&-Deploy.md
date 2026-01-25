@@ -3,7 +3,7 @@
 - npm (or yarn)
 
 ### Installation
-1. `git clone https://github.com/yourusername/fractal-traveler.git`
+1. `git clone https://github.com/rbrnka/fractal-traveler.git`
 2. `cd fractal-traveler`
 3. `npm install`
 
