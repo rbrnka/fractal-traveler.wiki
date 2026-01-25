@@ -1,3 +1,6 @@
+
+![fractal-2026-01-22_21-37-35](https://github.com/user-attachments/assets/cd0a538c-f547-449b-8e62-79bb843f918e)
+
 ## Why It Exists?
 
 This project was built as a practical companion to my essay **“[Unmasking Chaos](https://synaptory.substack.com/p/unmasking-chaos)”**, a narrative about deterministic chaos, self-similarity, and how complexity can emerge from simple rules.
