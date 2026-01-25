@@ -1,3 +1,4 @@
+# Interesting Points
 ![fractal-2025-03-07_09-21-28](https://github.com/user-attachments/assets/3a4e3845-470e-4a22-b452-e74e538f197e)
 ![fractal-2025-02-07_09-50-25](https://github.com/user-attachments/assets/83b60989-bbc3-4ca6-9059-7dee000bdfa2)
 <img width="895" height="895" alt="fractal-2025-01-30_17-27-43" src="https://github.com/user-attachments/assets/e27a677a-5447-46a6-b06b-58b8b80c91af" />
@@ -33,3 +34,5 @@
 ![fractal-2025-12-14_21-05-14](https://github.com/user-attachments/assets/9b44f357-4e81-4ec1-baf9-98980e8ce85d)
 ![fractal-2025-12-14_21-04-51](https://github.com/user-attachments/assets/c545b720-e821-47ae-8d7d-b2155269a40c)
 ![fractal-2025-12-14_21-04-29](https://github.com/user-attachments/assets/95691170-39e7-4734-9ea5-a08945ee7d85)
+
+# From Users
