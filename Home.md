@@ -8,13 +8,11 @@ This project was built as a practical companion to my essay **“[Unmasking Chao
 The Mandelbrot equation is famously compact, yet its boundary behaves like a coastline between stability and sensitivity.
 This app is a way to *experience* that idea directly: you don’t just read about chaos but steer through it.
 
-Back in 2001, I got my hands on the first fractal traveler program written in C by Jindrich Novy (newman@email.cz). There is no mention of this guy on today’s web, but back then, he was my hero. The program was compact, elegant, and worked surprisingly well, allowing very deep zooms on a Celeron CPU running at 500 MHz. Since then, I attempted to create a similar experience several times but never got far,
+Back in 2001, I got my hands on the first fractal traveler program written in C by Jindrich Novy (newman@email.cz). There is no mention of this guy on today’s web, but back then, he was my hero. The program was compact, elegant, and worked surprisingly well, allowing very deep zooms on a Celeron CPU running at 500 MHz. You can find it in the [repo](tbd). Since then, I attempted to create a similar experience several times but never got far,
 mostly due to a lack of motivation to dive into the deeper math of perturbation theory required to make it work beyond naive implementations.
 
 I always knew such an application must run on a GPU. With my web development experience, I wanted to combine the two and offer a unique experience in a web browser. Today, WebGL is mature enough for me to present you with a humble fractal explorer to enjoy on your own device, with reasonable zoom levels.
 
 I kept this repo public to honor knowledge sharing and the original program’s author. That program inspired me for years and fueled my passion for chaos theory.
 
-If you read this far, here’s a [link](https://fractal.brnka.com/#?view=eyJtb2RlIjoiMCIsInB4IjoiLTAuMjc2MDE1ODc1MTk3NzI5NjkiLCJweSI6IjAuODM1NzUxOTY4NzIzNTUzODQiLCJ6b29tIjoiNS43MjgwMzY3NTk1NjYxNjYzZS0xNCIsInIiOiI1LjY2MzYyOTM4NTY0MDc3ODIiLCJjeCI6bnVsbCwiY3kiOm51bGx9) to a secret Mandelbrot location that’s not part of the predefined views for you.
-
----
+> If you read this far, here’s a [link](https://fractal.brnka.com/#?view=eyJtb2RlIjoiMCIsInB4IjoiLTAuMjc2MDE1ODc1MTk3NzI5NjkiLCJweSI6IjAuODM1NzUxOTY4NzIzNTUzODQiLCJ6b29tIjoiNS43MjgwMzY3NTk1NjYxNjYzZS0xNCIsInIiOiI1LjY2MzYyOTM4NTY0MDc3ODIiLCJjeCI6bnVsbCwiY3kiOm51bGx9) to a secret Mandelbrot location that’s not part of the predefined views for you.
