@@ -1,12 +1,17 @@
-# About
-![fractal-2025-03-07_09-21-28](https://github.com/user-attachments/assets/3a4e3845-470e-4a22-b452-e74e538f197e)
+## Why It Exists?
 
-Inspired by the intricate beauty of fractals. Designed as an interactive exploration and learning experience with the [Unmasking Chaos](https://open.substack.com/pub/synaptory/p/unmasking-chaos?r=2qbtpc&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false) article on my blog.
+This project was built as a practical companion to my essay **“[Unmasking Chaos](https://synaptory.substack.com/p/unmasking-chaos)”**, a narrative about deterministic chaos, self-similarity, and how complexity can emerge from simple rules.
 
-You can choose to start with any of them, really. Your choice shapes the fractal of your future experience.
+The Mandelbrot equation is famously compact, yet its boundary behaves like a coastline between stability and sensitivity.
+This app is a way to *experience* that idea directly: you don’t just read about chaos but steer through it.
 
-> [!TIP]
-> Visit [the live app](https://fractal.brnka.com/) or [deploy your own instance](https://github.com/rbrnka/fractal-traveler/wiki/Deployment).
+Back in 2001, I got my hands on the first fractal traveler program written in C by Jindrich Novy (newman@email.cz). There is no mention of this guy on today’s web, but back then, he was my hero. The program was compact, elegant, and worked surprisingly well, allowing very deep zooms on a Celeron CPU running at 500 MHz. Since then, I attempted to create a similar experience several times but never got far,
+mostly due to a lack of motivation to dive into the deeper math of perturbation theory required to make it work beyond naive implementations.
 
-Latest stable: ![GitHub package.json version](https://img.shields.io/github/package-json/v/rbrnka/fractal-traveler)
+I always knew such an application must run on a GPU. With my web development experience, I wanted to combine the two and offer a unique experience in a web browser. Today, WebGL is mature enough for me to present you with a humble fractal explorer to enjoy on your own device, with reasonable zoom levels.
 
+I kept this repo public to honor knowledge sharing and the original program’s author. That program inspired me for years and fueled my passion for chaos theory.
+
+If you read this far, here’s a [link](https://fractal.brnka.com/#?view=eyJtb2RlIjoiMCIsInB4IjoiLTAuMjc2MDE1ODc1MTk3NzI5NjkiLCJweSI6IjAuODM1NzUxOTY4NzIzNTUzODQiLCJ6b29tIjoiNS43MjgwMzY3NTk1NjYxNjYzZS0xNCIsInIiOiI1LjY2MzYyOTM4NTY0MDc3ODIiLCJjeCI6bnVsbCwiY3kiOm51bGx9) to a secret Mandelbrot location that’s not part of the predefined views for you.
+
+---
