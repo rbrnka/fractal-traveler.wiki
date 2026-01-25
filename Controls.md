@@ -11,9 +11,9 @@ Each of these buttons also has a respective hotkey.
 | --- | --- | --- |
 | `Mandelbrot/Julia` |  | Switches between Mandelbrot and Julia fractals. When pressed with `Ctrl`, the fractal variables are persisted so you can see the equivalent sets |
 | `⇔` | `Z` | Switch fractals with persistence |
-| `View` | `0-9` | Interesting locations for you to explore. Hotkeys only work for the first ten |
-| `Dive` | `Shift+0-9` | Thematic animated loops for you to explore. Hotkeys only work for the first ten  (*Julia only*) |
-| `Palette` | `T` | Palette selection dropdown |
+| `View ▾` | `0-9` | Interesting locations for you to explore. Hotkeys only work for the first ten |
+| `Dive ▾` | `Shift+0-9` | Thematic animated loops for you to explore. Hotkeys only work for the first ten  (*Julia only*) |
+| `Palette ▾` | `T` | Palette selection dropdown |
 | `Demo/Stop` | `D` |  Enables demo mode / Stops current animation |
 | `cx/cy` | `Alt+Arrows` | Sliders to adjust the C value (*Julia only*) |
 | `Capture` | `Shift+S` | Takes a screenshot of the canvas without the controls. Includes watermark of the current coordinates |
