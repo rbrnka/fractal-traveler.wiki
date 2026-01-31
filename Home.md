@@ -15,4 +15,4 @@ I always knew such an application must run on a GPU. With my web development exp
 
 I kept this repo public to honor knowledge sharing and the original program’s author. That program inspired me for years and fueled my passion for chaos theory.
 
-> If you read this far, here’s a [link](http://fracta.brnka.com/#?view=eyJtb2RlIjoiMCIsInB4IjoiMC4xMTY0NTk2Nzc0MTU5MjkxOCIsInB5IjoiLTAuNjYzNTM1MzEyOTQ0NjQ5MDciLCJ6b29tIjoiMy43OTA5NzU0MzUyMjc5MjQ3ZS0xNCIsInIiOiIzLjI4OTc5Mjc4Mzg4MjkwOTEiLCJjeCI6bnVsbCwiY3kiOm51bGx9) to a secret Mandelbrot location that’s not part of the predefined views for you.
+> If you read this far, here’s a [link](http://fractal.brnka.com/#?view=eyJtb2RlIjoiMCIsInB4IjoiMC4xMTY0NTk2Nzc0MTU5MjkxOCIsInB5IjoiLTAuNjYzNTM1MzEyOTQ0NjQ5MDciLCJ6b29tIjoiMy43OTA5NzU0MzUyMjc5MjQ3ZS0xNCIsInIiOiIzLjI4OTc5Mjc4Mzg4MjkwOTEiLCJjeCI6bnVsbCwiY3kiOm51bGx9) to a secret Mandelbrot location that’s not part of the predefined views for you.
