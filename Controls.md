@@ -50,8 +50,10 @@ Each of these buttons also has a respective hotkey.
 | `Space` |  Zoom-in (`Option / Ctrl`: Zoom-out, `Shift`: Smoother step) |
 | `A` | Force resize |
 | `L` | Toggle debug panel |
-| `F` | Toggle *AdaptQ*: Adaptive iteration adjustment based on device's rendering performance |
-| `+ / -` | Increase / Decrease iterations manually (use with debug panel)
+| `F` | Toggle *AdaptQ*: Adaptive iteration adjustment based on device's rendering performance  |
+| `+ / -` | Increase / Decrease iterations manually when *AdaptQ* is enabled. Use with the debug panel. (`Shift`: Smoother step) |
+| `M` | Toggle analytic continuation (Riemann mode) |
+| `,` | Toggle critical strip display (Riemann mode) |
 | `Left / Right` | Horizontal pan (`Shift`: Smoother step) |
 | `Up / Down` | Vertical pan (`Shift`: Smoother step) |
 | `Alt+Left / Right` | Re (cx) stepping (*Julia only*) (`Shift`: Smoother step) |
