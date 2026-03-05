@@ -5,7 +5,7 @@ A reference guide for all tour points in the Fractal Traveler Riemann visualizer
 
 ---
 
-## Table of Contents
+### Table of Contents
 
 1. [Background](#background)
 2. [Special Values on the Real Axis](#special-values-on-the-real-axis)
@@ -18,7 +18,7 @@ A reference guide for all tour points in the Fractal Traveler Riemann visualizer
 
 ---
 
-## Background
+### Background
 
 The **Riemann zeta function** ζ(s) is a complex function defined for Re(s) > 1 by the Dirichlet series:
 
@@ -32,9 +32,9 @@ The zeros of ζ(s) are intimately connected to the distribution of prime numbers
 
 ---
 
-## Special Values on the Real Axis
+### Special Values on the Real Axis
 
-### Real Axis Overview
+#### Real Axis Overview
 
 **Visualizer view:** *X Axis*
 **Location:** Re(s) axis
@@ -43,7 +43,7 @@ The real axis hosts both the trivial zeros (negative even integers), special rat
 
 ---
 
-### Pole at s = 1
+#### Pole at s = 1
 
 **Visualizer view:** *Pole*
 **Location:** s = 1
@@ -53,7 +53,7 @@ The real axis hosts both the trivial zeros (negative even integers), special rat
 
 ---
 
-### ζ(0) = −1/2
+#### ζ(0) = −1/2
 
 **Visualizer view:** *Origin*
 **Location:** s = 0
