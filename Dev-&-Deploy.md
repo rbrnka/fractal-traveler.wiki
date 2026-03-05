@@ -20,5 +20,9 @@
 - `npm run palette-editor` to serve palette editor via npx (`localhost:3030`)
 > Check `package.json` for all build configurations
 
+# Config files
+- src/config/*
+- src/global/constants.js
+
 - Full documentation is available [here](https://fractal.brnka.com/docs/).
 - Also, check out open [issues](https://github.com/rbrnka/fractal-traveler/issues) and feel free to chime in!
