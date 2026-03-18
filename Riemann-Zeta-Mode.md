@@ -1,5 +1,3 @@
-# Riemann Zeta Function 
-
 A reference guide for all tour points you can find in the app. Organized by mathematical category, with historical context and primary sources.
 
 ---
