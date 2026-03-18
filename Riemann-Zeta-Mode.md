@@ -404,11 +404,9 @@ This is now called **Lehmer's phenomenon** (or a *Lehmer pair*). Such close pair
 
 **Source:** Lehmer (1956) [L1]
 
----
+--- 
 
 ## Modern Computational Milestones
-
----
 
 ### ZetaGrid — Distributed Computing (2001–2005)
 
