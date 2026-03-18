@@ -1,5 +1,15 @@
 <img  alt="image" src="https://github.com/user-attachments/assets/1d8ad38e-0e87-4e8e-98f0-aed0f350bc18" />
 
+## Table of Contents
+
+- [Background](#background)
+- [Reading the Mandelbrot Set](#reading-the-mandelbrot-set)
+- [Key Features](#key-features)
+- [Why It Matters](#why-it-matters)
+- [Notable Regions and Landmarks](#notable-regions-and-landmarks)
+
+---
+
 ## Background
 
 The **Mandelbrot set** is the set of complex numbers `c` for which the iteration
