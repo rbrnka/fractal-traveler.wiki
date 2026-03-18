@@ -1,4 +1,4 @@
-A reference guide for all tour points you can find in the app. Organized by mathematical category, with historical context and primary sources.
+<img alt="image" src="https://github.com/user-attachments/assets/a8b63e08-ba45-471d-a127-d5bdc0abaedb" />
 
 ---
 
@@ -30,6 +30,9 @@ The zeros of ζ(s) are intimately connected to the distribution of prime numbers
 ---
 
 ## Special Values on the Real Axis
+
+A reference guide for all tour points you can find in the app. Organized by mathematical category, with historical context and primary sources.
+
 
 ### Real Axis Overview
 
