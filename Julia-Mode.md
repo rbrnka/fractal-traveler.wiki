@@ -1,5 +1,15 @@
 <img alt="image" src="https://github.com/user-attachments/assets/dc285ac3-11e1-4ccb-b276-925caf6efe81" />
 
+## Table of Contents
+
+- [Background](#background)
+- [Connection to the Mandelbrot Set](#connection-to-the-mandelbrot-set)
+- [What Julia Sets Look Like](#what-julia-sets-look-like)
+- [Why Julia Sets Matter](#why-julia-sets-matter)
+- [Notable Julia Locations](#notable-julia-locations)
+
+---
+
 ## Background
 
 A **Julia set** is generated from the quadratic iteration
