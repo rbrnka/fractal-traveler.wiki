@@ -2,9 +2,9 @@
 
 | Mandelbrot                                                                                                                         | Julia                                                                                                                              |
 |:-----------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------|
-| <img height="153" alt="image" src="https://github.com/user-attachments/assets/3f247424-64de-419d-8491-3a35b2d8e038" /> | <img height="185" alt="image" src="https://github.com/user-attachments/assets/7ec30525-3ba5-4f4f-a23c-5865723c3852" /> |
+| <img alt="image" src="https://github.com/user-attachments/assets/3f247424-64de-419d-8491-3a35b2d8e038" /> | <img alt="image" src="https://github.com/user-attachments/assets/7ec30525-3ba5-4f4f-a23c-5865723c3852" /> |
 | __Riemann__                                                                                                                        | __Rössler__                                                                                                                        |
-| <img height="148" alt="image" src="https://github.com/user-attachments/assets/61557ac5-a298-412d-987f-151770e124c8" /> | <img height="177" alt="image" src="https://github.com/user-attachments/assets/bc5bdc1b-0ade-4f38-839a-f7914e91065e" /> |
+| <img alt="image" src="https://github.com/user-attachments/assets/61557ac5-a298-412d-987f-151770e124c8" /> | <img alt="image" src="https://github.com/user-attachments/assets/bc5bdc1b-0ade-4f38-839a-f7914e91065e" /> |
 
 
 
